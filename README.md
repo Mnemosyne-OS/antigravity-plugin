@@ -83,5 +83,5 @@ desktop application (open core).
 
 ## Acknowledgments
 
-Mnemosyne OS started on early Gemini models. Thanks to Google for Gemini and
+Mnemosyne OS started on Gemini 1.5. Thanks to Google for Gemini and
 Antigravity.
