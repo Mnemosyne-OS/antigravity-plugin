@@ -1,17 +1,58 @@
 # Mnemosyne OS for Antigravity
 
-Connect Antigravity to [Mnemosyne OS](https://mnemosyne-os.io), a local memory
-desktop app for Windows, macOS (Apple silicon) and Linux.
+Turn [Mnemosyne OS](https://mnemosyne-os.io) into a visual cockpit for
+Antigravity and launch your own apps on a tier-1, local memory operating system
+for Windows, macOS (Apple silicon) and Linux.
+
+This plugin bundles always-on safety rules and four workflows for Antigravity.
+They connect your agent to isolated vaults, live desktop canvases, offline
+voice engines, Telegram render reviews and custom apps on your machine.
+
+| Surface | Link |
+|---|---|
+| Product site | [mnemosyne-os.io](https://mnemosyne-os.io) |
+| Documentation | [docs.mnemosyne-os.io](https://docs.mnemosyne-os.io) |
+| Company and labs | [mnemosyne-os.com](https://mnemosyne-os.com) |
+| App source repository | [Mnemosyne-OS/Mnemosyne-Neural-OS](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS) |
+| Custom app and cartridge SDKs | [npmjs.com/org/mnemosyne_os](https://www.npmjs.com/org/mnemosyne_os) |
+
+## A visual cockpit for Antigravity
+
+Once connected, Mnemosyne OS gives Antigravity users a spatial control room
+alongside every coding session.
+
+- **Live agent cards and radar:** Pin live session cards on the canvas with
+  `mnemosyne_cockpit_update`. Detect file and branch edits across Antigravity
+  and Claude Code transcripts, even app closed.
+- **Board, windows and apps:** Open, focus, fullscreen and arrange desktops,
+  links and widgets. Control interactive apps such as `God's Eye View`, `Atlas`,
+  `Molecule`, `Vitrine Studio`, `MnemoClio` and `MnemoCRM` via `os_find` and
+  `os_run`.
+- **Shared tasks and watches:** Track tasks in your To-do list, edit Agenda
+  appointments and read Pheme watch radars.
+- **Voice, video and Telegram review:** Generate offline voice-overs and voice
+  clones (`qwen3`, `chatterbox`, `zonos`, `piper`) locally. Render avatar films
+  and note videos, then review frames in Mnemosyne OS or on Telegram.
+
+## Launch your own apps on a tier-1 memory layer
+
+Antigravity users can build and launch their own apps on governed local
+vaults.
+
+- **Guided creation:** Build websites in **Vitrine Studio** or 3D objects in
+  **Lab 3D**. Frame custom app specs in **Muse** and hand them to Antigravity.
+- **Sandboxed canvas cartridges:** Build React or Vite widgets inside the canvas
+  with
+  [`@mnemosyne_os/cartridge-sdk`](https://www.npmjs.com/package/@mnemosyne_os/cartridge-sdk)
+  under user permissions.
+- **Standalone Layer 2 apps:** Connect Node or browser apps on `127.0.0.1:7799`
+  with [`@mnemosyne_os/sdk`](https://www.npmjs.com/package/@mnemosyne_os/sdk)
+  or `npm create @mnemosyne_os/app`.
 
 Watched folders feed isolated vaults on your machine. Search fuses vector
-ranking with a local BM25 keyword channel. Set `MNEMO_VAULTS` in your MCP
-config to choose which vaults your agent may reach.
-
-- Product site: [mnemosyne-os.io](https://mnemosyne-os.io)
-- Documentation: [docs.mnemosyne-os.io](https://docs.mnemosyne-os.io)
-- Company and labs: [mnemosyne-os.com](https://mnemosyne-os.com)
-- App source repository:
-  [Mnemosyne-OS/Mnemosyne-Neural-OS](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS)
+ranking with local BM25 (`mnemosyne_memory_query`) and RAG answers
+(`mnemosyne_memory_ask`). Protection tiers (`MAXIMUM`, `isolated`), Dream State
+links and Resonance keep memory separate and resumable.
 
 ## Requirements
 
