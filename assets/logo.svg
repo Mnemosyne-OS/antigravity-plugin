@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="mnemoBg" x1="24" y1="24" x2="232" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+    <linearGradient id="mnemoAccent" x1="48" y1="48" x2="208" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% safe margin around 256x256 frame (26px inset -> 204x204 rounded squircle) -->
+  <rect x="26" y="26" width="204" height="204" rx="46" fill="url(#mnemoBg)" stroke="url(#mnemoAccent)" stroke-width="6"/>
+  <!-- Outer orbital resonance ring -->
+  <circle cx="128" cy="128" r="66" stroke="url(#mnemoAccent)" stroke-width="3.5" stroke-dasharray="10 8" opacity="0.7"/>
+  <!-- Neural M / Memory Spine -->
+  <path d="M82 164V94L128 136L174 94V164" stroke="#F8FAFC" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Sovereign Core Nodes -->
+  <circle cx="82" cy="94" r="8" fill="#34D399"/>
+  <circle cx="128" cy="136" r="9" fill="#38BDF8"/>
+  <circle cx="174" cy="94" r="8" fill="#34D399"/>
+  <circle cx="128" cy="62" r="5" fill="#34D399"/>
+  <circle cx="128" cy="194" r="5" fill="#38BDF8"/>
+</svg>

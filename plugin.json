@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "mnemosyne-os",
+  "displayName": "Mnemosyne OS",
+  "version": "1.0.0",
+  "description": "Skills and safety rules for Mnemosyne OS in Antigravity: vault memory recall, multi-agent checks, render review, local voice, and desktop app control.",
+  "logo": "assets/logo.svg",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "mcp",
+    "local-first",
+    "agents",
+    "desktop"
+  ],
+  "author": {
+    "name": "Tony Trochet",
+    "url": "https://mnemosyne-os.io"
+  },
+  "homepage": "https://mnemosyne-os.io",
+  "repository": "https://github.com/Mnemosyne-OS/antigravity-plugin",
+  "suggestedPrompts": [
+    "List my Mnemosyne OS vaults and check whether other coding agents are editing files in this repository.",
+    "List my Mnemosyne OS vaults, then search the right one for past architecture decisions and summarize what matters for this task.",
+    "Open Atlas in Mnemosyne OS and focus on the heart, or guide me to connect desktop actions if needed."
+  ]
+}
